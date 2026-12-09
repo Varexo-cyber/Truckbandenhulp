@@ -53,8 +53,7 @@ function omhulsel(inhoud) {
 <tr><td style="padding:30px">${inhoud}</td></tr>
 <tr><td style="background:${MERK.achter};padding:20px 30px;font-size:12px;line-height:1.6;color:#5A6780">
   ${MERK.naam} · ${MERK.tagline}<br>
-  <a href="tel:${MERK.telefoonLink}" style="color:#5A6780">${MERK.telefoon}</a> · <a href="mailto:${MERK.adres}" style="color:#5A6780">${MERK.adres}</a> · <a href="${MERK.site}" style="color:#5A6780">${MERK.domein}</a><br>
-  ${MERK.naam} is een handelsnaam van D&amp;D Mobiliteit B.V. · Kraijenhoffstraat 137 A, 1018 RG Amsterdam · KvK 98721607
+  <a href="tel:${MERK.telefoonLink}" style="color:#5A6780">${MERK.telefoon}</a> · <a href="mailto:${MERK.adres}" style="color:#5A6780">${MERK.adres}</a> · <a href="${MERK.site}" style="color:#5A6780">${MERK.domein}</a>
 </td></tr></table></td></tr></table></body></html>`;
 }
 
@@ -85,8 +84,7 @@ function bevestiging(data) {
   </div>
 </td></tr>
 <tr><td style="border-top:1px solid #E6E9EF;padding:18px 0 0;font-size:12px;line-height:1.7;color:#8A94A6">
-  <a href="tel:${MERK.telefoonLink}" style="color:#5A6780;text-decoration:none">${MERK.telefoon}</a> &nbsp;·&nbsp; <a href="mailto:${MERK.adres}" style="color:#5A6780;text-decoration:none">${MERK.adres}</a> &nbsp;·&nbsp; <a href="${MERK.site}" style="color:#5A6780;text-decoration:none">${MERK.domein}</a><br>
-  ${MERK.naam} is een handelsnaam van D&amp;D Mobiliteit B.V., Kraijenhoffstraat 137 A, 1018 RG Amsterdam, KvK 98721607
+  <a href="tel:${MERK.telefoonLink}" style="color:#5A6780;text-decoration:none">${MERK.telefoon}</a> &nbsp;·&nbsp; <a href="mailto:${MERK.adres}" style="color:#5A6780;text-decoration:none">${MERK.adres}</a> &nbsp;·&nbsp; <a href="${MERK.site}" style="color:#5A6780;text-decoration:none">${MERK.domein}</a>
 </td></tr>
 </table></td></tr></table></body></html>`;
 }

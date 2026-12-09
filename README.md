@@ -1,7 +1,7 @@
 # Truckbandenhulp
 
 Website van Truckbandenhulp, de mobiele bandenservice voor vrachtwagens,
-trailers en zwaar transport van D&D Mobiliteit B.V.
+trailers en zwaar transport.
 
 - **Domein:** truckbandenhulp.nl
 - **Telefoon en WhatsApp:** 085 744 4166
